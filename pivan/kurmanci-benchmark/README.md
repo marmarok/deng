@@ -54,12 +54,14 @@ Lower case, punctuation removed, numbers written out as words on both sides, cir
 
 **Data:** [FLEURS-Kobani](https://huggingface.co/datasets/aranemini/northern-kurdish-fleurs) · Common Voice 27 (Mozilla) · Haig, Geoff, Maria Vollmer and Hanna Thiele. 2024. *Northern Kurdish (Kurmanji) DoReCo dataset.* In Seifart, Paschen and Stave (eds.), Language Documentation Reference Corpus (DoReCo) 2.0. https://doi.org/10.34847/nkl.ca10ez5t (CC BY 4.0)
 
-**Not measured yet:** Kurmanji text-writing models such as AlavYunus/kurmanji-qwen3-8b, Seamless M4T, and closed services.
+**Not measured yet:** Kurmanji text-writing models such as AlavYunus/kurmanji-qwen3-8b, and Seamless M4T.
+
+**mazdek AI** ([mazdek.ai](https://mazdek.ai/en), closed service) offers both Kurmanji speech to text and text to speech, so it belongs in both tables. Its [content policy](https://mazdek.ai/content-use.txt) (version 2026-12-11.1) allows the evaluation of models with its output only with written permission. We have no such permission yet, so there is no score here. A missing score says nothing about its quality.
 
 ## Kurmancî
 
-Me modelên vekirî yên kurmancî li ser heman dengan pîvan. Di xwendina dirêj û çîrokên xwezayî de guhê Deng herî kêm xeletiyan dike. Di hevokên kurt ên Common Voice de modelên din çêtir in. Dengê Deng di nav dengên ku me pîvane de yê herî zelal e. Ev pîvan zelaliyê nîşan dide, ne xwezayîbûnê.
+Me modelên vekirî yên kurmancî li ser heman dengan pîvan. Di xwendina dirêj û çîrokên xwezayî de guhê Deng herî kêm xeletiyan dike. Di hevokên kurt ên Common Voice de modelên din çêtir in. Dengê Deng di nav dengên ku me pîvane de yê herî zelal e. Ev pîvan zelaliyê nîşan dide, ne xwezayîbûnê. mazdek AI hêj nehatiye pîvandin, ji ber ku ji bo vê destûra nivîskî ya wan lazim e.
 
 ## Türkçe
 
-Açık Kurmancî modellerini aynı seslerle ölçtük. Uzun okumada ve doğal anlatıda en az hatayı Deng'in kulağı yapıyor. Common Voice'un kısa cümlelerinde başka modeller daha iyi. Ölçtüğümüz sesler içinde en anlaşılır olanı Deng'in sesi. Bu ölçüm anlaşılırlığı gösterir, doğallığı göstermez.
+Açık Kurmancî modellerini aynı seslerle ölçtük. Uzun okumada ve doğal anlatıda en az hatayı Deng'in kulağı yapıyor. Common Voice'un kısa cümlelerinde başka modeller daha iyi. Ölçtüğümüz sesler içinde en anlaşılır olanı Deng'in sesi. Bu ölçüm anlaşılırlığı gösterir, doğallığı göstermez. mazdek AI henüz ölçülmedi, çünkü bunun için yazılı izinleri gerekiyor.
