@@ -1,0 +1,72 @@
+{
+ "Deng S34 (not published: reader's voice)": {
+  "sentences": 267,
+  "cer": 3.2,
+  "perfect_pct": 66,
+  "no_text": 2,
+  "minus_ours_ci95": [
+   -0.7,
+   1.3
+  ]
+ },
+ "Deng S34+ManaTTS": {
+  "sentences": 267,
+  "cer": 2.9,
+  "perfect_pct": 65,
+  "no_text": 1,
+  "minus_ours_ci95": [
+   0.0,
+   0.0
+  ]
+ },
+ "VoxCPM2 untrained (our base)": {
+  "sentences": 267,
+  "cer": 31.2,
+  "perfect_pct": 10,
+  "no_text": 33,
+  "minus_ours_ci95": [
+   24.2,
+   32.0
+  ]
+ },
+ "atenax/kurmanci-tts-piper (speaker 54)": {
+  "sentences": 267,
+  "cer": 7.6,
+  "perfect_pct": 38,
+  "no_text": 1,
+  "minus_ours_ci95": [
+   3.4,
+   5.9
+  ]
+ },
+ "amedcj/kurmanji-tts-berfin": {
+  "sentences": 267,
+  "cer": 5.4,
+  "perfect_pct": 48,
+  "no_text": 1,
+  "minus_ours_ci95": [
+   1.2,
+   3.9
+  ]
+ },
+ "facebook/mms-tts-kmr-script_latin": {
+  "sentences": 267,
+  "cer": 7.7,
+  "perfect_pct": 33,
+  "no_text": 3,
+  "minus_ours_ci95": [
+   3.3,
+   6.2
+  ]
+ },
+ "amedcj/kurdish-xtts-v1": {
+  "sentences": 267,
+  "cer": 37.2,
+  "perfect_pct": 4,
+  "no_text": 69,
+  "minus_ours_ci95": [
+   29.6,
+   39.0
+  ]
+ }
+}

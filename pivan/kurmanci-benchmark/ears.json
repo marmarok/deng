@@ -1,0 +1,258 @@
+{
+ "fleurs": {
+  "Deng U5": {
+   "clips": 499,
+   "wer": 25.2,
+   "cer": 7.5,
+   "strict_wer": 27.0,
+   "minus_u5_ci95": [
+    0.0,
+    0.0
+   ]
+  },
+  "Omnilingual LLM 3B": {
+   "clips": 499,
+   "wer": 29.5,
+   "cer": 8.4,
+   "strict_wer": 32.5,
+   "minus_u5_ci95": [
+    3.5,
+    5.1
+   ]
+  },
+  "TinyASR ku": {
+   "clips": 499,
+   "wer": 30.8,
+   "cer": 11.3,
+   "strict_wer": 32.8,
+   "minus_u5_ci95": [
+    4.4,
+    6.9
+   ]
+  },
+  "Omnilingual CTC 1B": {
+   "clips": 499,
+   "wer": 36.1,
+   "cer": 10.0,
+   "strict_wer": 37.5,
+   "minus_u5_ci95": [
+    10.0,
+    11.9
+   ]
+  },
+  "Omnilingual LLM 1B": {
+   "clips": 499,
+   "wer": 30.0,
+   "cer": 8.7,
+   "strict_wer": 32.4,
+   "minus_u5_ci95": [
+    4.1,
+    5.7
+   ]
+  },
+  "MehdiMsv/whisper-largev3": {
+   "clips": 499,
+   "wer": 100.0,
+   "cer": 88.8,
+   "strict_wer": 101.2,
+   "minus_u5_ci95": [
+    73.6,
+    76.0
+   ]
+  },
+  "amedcj/whisper-kurmanji-v2": {
+   "clips": 499,
+   "wer": 44.3,
+   "cer": 14.3,
+   "strict_wer": 46.9,
+   "minus_u5_ci95": [
+    17.4,
+    21.2
+   ]
+  },
+  "aranemini/whisper-v3-large": {
+   "clips": 499,
+   "wer": 37.6,
+   "cer": 12.9,
+   "strict_wer": 40.2,
+   "minus_u5_ci95": [
+    11.1,
+    13.6
+   ]
+  },
+  "samil24/whisper-small-kurmanji-v13": {
+   "clips": 499,
+   "wer": 44.5,
+   "cer": 13.4,
+   "strict_wer": 46.9,
+   "minus_u5_ci95": [
+    18.1,
+    20.6
+   ]
+  }
+ },
+ "cv": {
+  "Deng U5": {
+   "clips": 500,
+   "wer": 13.9,
+   "cer": 3.5,
+   "strict_wer": 13.9,
+   "minus_u5_ci95": [
+    0.0,
+    0.0
+   ]
+  },
+  "Omnilingual LLM 3B": {
+   "clips": 500,
+   "wer": 15.6,
+   "cer": 3.9,
+   "strict_wer": 15.7,
+   "minus_u5_ci95": [
+    0.5,
+    3.1
+   ]
+  },
+  "TinyASR ku": {
+   "clips": 500,
+   "wer": 9.6,
+   "cer": 2.7,
+   "strict_wer": 9.7,
+   "minus_u5_ci95": [
+    -5.7,
+    -2.9
+   ]
+  },
+  "Omnilingual CTC 1B": {
+   "clips": 500,
+   "wer": 28.9,
+   "cer": 9.3,
+   "strict_wer": 29.1,
+   "minus_u5_ci95": [
+    12.8,
+    17.2
+   ]
+  },
+  "Omnilingual LLM 1B": {
+   "clips": 500,
+   "wer": 16.3,
+   "cer": 4.1,
+   "strict_wer": 16.4,
+   "minus_u5_ci95": [
+    1.3,
+    3.6
+   ]
+  },
+  "MehdiMsv/whisper-largev3": {
+   "clips": 500,
+   "wer": 101.2,
+   "cer": 89.9,
+   "strict_wer": 101.2,
+   "minus_u5_ci95": [
+    85.5,
+    89.0
+   ]
+  },
+  "amedcj/whisper-kurmanji-v2": {
+   "clips": 500,
+   "wer": 7.4,
+   "cer": 1.9,
+   "strict_wer": 7.4,
+   "minus_u5_ci95": [
+    -8.1,
+    -4.9
+   ]
+  },
+  "aranemini/whisper-v3-large": {
+   "clips": 500,
+   "wer": 2.9,
+   "cer": 0.8,
+   "strict_wer": 2.9,
+   "minus_u5_ci95": [
+    -12.7,
+    -9.1
+   ]
+  },
+  "samil24/whisper-small-kurmanji-v13": {
+   "clips": 500,
+   "wer": 3.6,
+   "cer": 1.0,
+   "strict_wer": 3.7,
+   "minus_u5_ci95": [
+    -12.1,
+    -8.4
+   ]
+  }
+ },
+ "doreco": {
+  "Deng U5": {
+   "clips": 524,
+   "wer": 48.5,
+   "cer": 15.2,
+   "strict_wer": 49.5,
+   "minus_u5_ci95": [
+    0.0,
+    0.0
+   ]
+  },
+  "Omnilingual LLM 3B": {
+   "clips": 524,
+   "wer": 58.1,
+   "cer": 20.7,
+   "strict_wer": 59.0,
+   "minus_u5_ci95": [
+    8.0,
+    11.4
+   ]
+  },
+  "TinyASR ku": {
+   "clips": 524,
+   "wer": 55.3,
+   "cer": 24.8,
+   "strict_wer": 56.3,
+   "minus_u5_ci95": [
+    5.1,
+    8.6
+   ]
+  },
+  "MehdiMsv/whisper-largev3": {
+   "clips": 524,
+   "wer": 102.1,
+   "cer": 89.9,
+   "strict_wer": 102.1,
+   "minus_u5_ci95": [
+    51.5,
+    55.4
+   ]
+  },
+  "amedcj/whisper-kurmanji-v2": {
+   "clips": 524,
+   "wer": 65.6,
+   "cer": 25.5,
+   "strict_wer": 66.3,
+   "minus_u5_ci95": [
+    15.5,
+    18.9
+   ]
+  },
+  "aranemini/whisper-v3-large": {
+   "clips": 524,
+   "wer": 63.5,
+   "cer": 25.9,
+   "strict_wer": 64.3,
+   "minus_u5_ci95": [
+    10.7,
+    20.9
+   ]
+  },
+  "samil24/whisper-small-kurmanji-v13": {
+   "clips": 524,
+   "wer": 63.9,
+   "cer": 23.7,
+   "strict_wer": 64.4,
+   "minus_u5_ci95": [
+    13.8,
+    17.1
+   ]
+  }
+ }
+}
