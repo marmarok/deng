@@ -1,6 +1,6 @@
 # Sık sorulan sorular
 
-*Kurdî: [PIRS-U-BERSIV.md](PIRS-U-BERSIV.md) · English: [FAQ.md](FAQ.md) · Son güncelleme: 18 Ekim 2026*
+*Kurdî: [PIRS-U-BERSIV.md](PIRS-U-BERSIV.md) · English: [FAQ.md](FAQ.md) · 11, 15, 17, 21, 23, 24, 32 ve 36. sorular 30 Aralık 2026'da güncellendi; öbürleri çoğunlukla Ekim 2026'yı anlatır*
 
 Bu sorular, projeyi yürüten kişinin bugüne kadar sorduğu sorulardan ve projeye bakan birinin sorabileceği sorulardan derlendi. Bütün sayılar ölçüm dosyalarından alındı (`pivan/`, `dane/`, `DEFTER.md`). Bir sayı yanlışsa ya da eksikse, lütfen GitHub'da "Issues" bölümüne yazın.
 
@@ -61,14 +61,16 @@ Hazır bir temel model alıyoruz ve ona Kürtçe ses ile doğru yazısını gös
 - **Hesap başına işler:** Kulak, ses ve veri hattı ayrı hesaplarda yürür ve hesaplar birbirine karışmaz.
 - **Defter:** DEFTER.md her işin nerede yapıldığını yazar: ekran kartı mı, işlemci mi, Claude'un kendisi mi, Mac mi.
 
-**11. Ne kadar para harcandı?**
-
+**11. Ne açık, ne kapalı?**
+- **Açık:** ölçümler, kesit başına sayılar, puanlayıcı, sınav cümleleri, ilk kulak eğitimlerinin kodu, serbest lisanslı kaynakların listesi.
+- **Kapalı:** model ağırlıkları, izinle kullanılan sesler ve yazıları, kaynakların tam listesi, güncel eğitim tarifleri.
+- **Neden:** [ENCAM.md](ENCAM.md#açık-olan-ve-olmayan) içindeki tabloda.
 
 **12. Bölücü (tokenizer) nedir? Kürtçeye uyarlanmalı mı?**
 - **Ne yapar:** Model yazıyı harf ya da sözcük olarak değil, küçük parçalar halinde görür. Bu parçaları ayıran araca bölücü denir.
 - **Kulakta:** Bölücü her Kürtçe harfi tanıyor; tanımadığı harf yok.
 - **Seste:** Kürtçe bir sözcük ortalama 2,83 parçaya bölünüyor; İngilizcede bu sayı 1,35, Türkçede 4,18. ê, î, û, ç ve ş ayrı parçalar.
-- **Karar:** Şimdilik değiştirmiyoruz. Bölücü değişirse model sözcük karşılıklarını baştan öğrenmek zorunda kalır, bu da bizim veri miktarımızla riskli. Bölücü denemesi Aralık'a planlı.
+- **Karar (kasım):** Ses artık Kürtçeyi parça parça değil harf harf görüyor; anlaşılırlık arttı. Kulağın bölücüsü değişmedi. Ayrıntı: `makale/`.
 
 **13. Kürtçede harflerden fazla ses var mı?**
 Evet. Alfabede 31 harf var ama dilbilimciler daha fazla ses sayıyor:
@@ -91,9 +93,10 @@ Kaynaklar: Samî Tan ve Barzo Omar Mahmoud (2016). Kulak standart yazımla yazar
 |---|---|---|---|
 | Common Voice 27 (Kurmancî) | CC0 | 44.549 parça, 49,8 saat | ✅ kulak eğitimine girdi |
 | FLEURS (Kurmancî) | CC BY 4.0 | 3.556 parça, 11,7 saat | ✅ kulak eğitimine girdi |
-| Dengê Amerîka arşivi | Kamu malı (yalnız VOA'nın kendi ürettiği) | ~2.700 kayıt, ~1.020 saat | ⬜ sırada (önce dil denetimi) |
+| Dengê Amerîka arşivi | Kamu malı (yalnız VOA'nın kendi ürettiği) | ham ~1.020 saat | ✅ bir bölümü kulak eğitimine girdi |
+| İzinle kullanılan kayıtlar | Hak sahibinin izni | listelenmiyor | ✅ iki modelde de var; yayımlanmaz |
 
-Tam liste: `dane/`.
+29 Aralık 2026'da 3.481 saat ses işlenmiş ve Kurmancî denetiminden geçmişti. Çoğu henüz eğitimde kullanılmadı. `dane/` ilk kulak eğitimini (ekim) listeler.
 
 **16. Bir kaydın gerçekten Kürtçe olduğunu nasıl anlıyorsunuz?**
 - **Common Voice ve FLEURS:** Zaten Kürtçe. Common Voice'ta her kaydı başka gönüllüler dinleyip onaylıyor.
@@ -106,15 +109,15 @@ Tam liste: `dane/`.
 Kuralların tamamı: `dane/qaideyen-ketina-perwerdeye.json`.
 
 **17. Sesleri gerçekten aldığınızı, uydurmadığınızı nasıl bilebilirim?**
-- **Her kaydın adı:** Kullanılan her kaydın adı `dane/` klasöründe yazılı. Common Voice ve FLEURS adları o verilerin kendi açık dosyalarında aranıp bulunabilir.
-- **Dengê Amerîka:** Her kaydın sitedeki adresi ve süresi listede olacak. Tıklayıp aynı kaydı dinleyebilir, süreleri karşılaştırabilirsiniz.
-- **Doğrulama:** Kod ve ölçüm sonuçları açık; aynı işi yeniden çalıştırıp aynı sayıyı alabilirsiniz.
+- **İlk kulak eğitimi:** Ekimde kullanılan her Common Voice ve FLEURS kaydının adı `dane/` klasöründe yazılı; o verilerin kendi açık dosyalarında aranıp bulunabilir.
+- **İzinli kayıtlar:** Bunları listeleyemiyor ve yayımlayamıyoruz, yani dışarıdan denetlenemez. Bunu açıkça söylüyoruz.
+- **Sonuçlar:** Öbür modellerle karşılaştırma açık sınav setlerinde yapıldı. Kesit başına sayılar ve puanlayıcı `pivan/kurmanci-benchmark/` içinde.
 
 **18. Ne kadar veri gerekiyor? Nereden gelecek?**
-- **Ses:** Temel modelin kılavuzu yeni bir dil için 500 saatten fazla temiz ses öneriyor. Bugün eğitimde 61,5 saat var.
+- **Ses:** Temel modelin kılavuzu yeni bir dil için 500 saatten fazla temiz ses öneriyor. Bugünkü ses tek okurun 33,5 saatinden öğrendi; daha fazlası toplandı (bkz. 15. soru).
 - **Kaynaklar:**
-  - Dengê Amerîka (~1.020 saat, kontrol bekliyor)
-  - izin istenen radyo, podcast ve sesli kitaplar (mektuplar gönderildi, yazılı izin bekleniyor)
+  - Dengê Amerîka ve başka açık arşivler
+  - izinle kullanılan radyo, podcast ve sesli kitaplar
   - gönüllülerin okumaları ve sohbet kayıtları
 
 **19. Kayıtlar kaliteye göre ayrılıyor mu?**
@@ -136,9 +139,11 @@ Evet, dört sınıf var. Her kesit otomatik ölçülür: gürültü, telefon ses
 - **Sesten:** Bazı okuyucular soruyu düz okuyor. Ezgi ölçeri bunları eler.
 
 **21. Telif ve izin nasıl?**
-- **Lisans:** Yalnız açık lisanslı ya da kamu malı veri kullanılıyor.
-- **Dengê Amerîka:** Yalnız VOA'nın kendi ürettiği malzeme kamu malı. AP, Reuters ve AFP malzemesi değil, bu yüzden video bölümü dışarıda.
-- **İzinli kaynaklar:** İzin yazılı, el yazısıyla ve imzalı olmalı. İkinci bir yoldan doğrulanır.
+- **Açık veri:** Serbest lisanslı ya da kamu malı kayıtlar.
+- **Dengê Amerîka:** Yalnız VOA'nın kendi ürettiği malzeme kamu malı. AP, Reuters ve AFP malzemesi değil.
+- **İzinle:** Hak sahiplerine yazıyoruz; açık bir onay yeterli. Her izin, şartlarıyla birlikte kaydedilir.
+- **Sınırlar:** İzinle kullanılan kayıtlar yayımlanmaz, kimsenin sesi kopya olarak sunulmaz.
+- **İtiraz:** Bir kaydın sahibiyseniz ve kullanılmasını istemiyorsanız Issues bölümüne yazın; sonraki modellere girmez.
 
 **22. Sınav cümleleri eğitime giriyor mu?**
 Hayır. Sınav setleri kilitli; kod, eğitime girmeye çalışan bir sınav cümlesini reddeder. Bir model sınav cümlesini önceden görürse puanı yalan söyler.
@@ -149,21 +154,20 @@ Hayır. Sınav setleri kilitli; kod, eğitime girmeye çalışan bir sınav cüm
 - **CER:** 100 harfte kaç harfin yanlış olduğu.
 - **WER:** 100 sözcükte kaç sözcüğün yanlış olduğu.
 
-18 Ekim 2026, en iyi kulak:
+29 Aralık 2026:
 
-| Sınav | Temel model | Bizim kulak |
-|---|---|---|
-| Aynı 500 kesitte WER | %29,3 | **%24,3** |
-| 999 kesitin tamamı | — | CER %7,1 · WER %24,2 |
-| Common Voice | — | WER %13,4 |
-| FLEURS | — | WER %27,4 |
+| Sınav (100 sözcükte yanlış) | Temel model | Bizim kulak |
+|---|---:|---:|
+| Uzun okuma (FLEURS-Kobani) | 30,0 | **25,2** |
+| Kısa okuma (Common Voice 27) | 16,3 | **13,9** |
+| Doğal anlatı (DoReCo) | 58,1 (3B model) | **48,5** |
 
-Hedef sohbette 100 harfte en çok 5 hata. Daha yoldayız.
+Common Voice'un kısa cümlelerinde başka dört açık model bizden iyi. Günlük sohbet için henüz sayı veremiyoruz: insanların düzelttiği sınav bitmedi. Ayrıntı: [ENCAM.md](ENCAM.md#türkçe).
 
 **24. Ses ne durumda?**
-- **Ezgi:** Son denemede (257 cümle) soruların %70'i soru gibi söylendi. İnsan okumalarında bu oran %69.
-- **Anlaşılırlık:** Henüz yetmiyor; 100 harfte yaklaşık 16 hata.
-- **Asıl çözüm:** Daha çok temiz Kürtçe ses.
+- **Anlaşılırlık:** 100 harfte 2,9 hata; ölçtüğümüz yedi sesin en iyisi (29 Aralık 2026).
+- **Soru ezgisi:** Hâlâ zayıf. 74 soru cümlesinin 12'şer okunduğu makine ölçümünde okumaların %37'si soru gibi duyuldu (29 Aralık 2026).
+- **Doğallık:** Yeterli sayıda dinleyiciyle yapılmış kör dinleme sonucu yok.
 
 **25. Sınav sonucunu kim okuyor? Gerçeği gösteriyor mu?**
 - **Puanı kim çıkarıyor:** İnsan değil, bir hesap. Kulağın yazdığı, kaynağın doğru metniyle harf harf karşılaştırılıyor.
@@ -219,9 +223,9 @@ Hayır. Yapay zekâ işlerini proje yürütür; katılanlar dinler, okur, düzel
 
 **32. Sesimi verirsem ne olur? Hakkım ne olur?**
 - **Sözleşme:** Sesiniz yazılı bir sözleşmeyle alınır; ne için kullanılacağı orada yazar.
-- **Kayıtların saklanması:** Kayıtlar yalnız proje yürütücüsünün gizli hesabında işlenir, başka hesaba gitmez.
+- **Kayıtların saklanması:** Kayıtlar projenin kapalı deposunda durur, yalnız bu proje için kullanılır ve yayımlanmaz.
 - **İznin geri alınması:** İzninizi geri alırsanız kaydınız sonraki modellere girmez.
-- **Kopyalama:** Model yayınlanırken başkasının sesini kopyalama özelliği kapatılır.
+- **Kopyalama:** Sesinizi kopya olarak sunmayız.
 
 **33. Kişisel bilgilerim yayımlanır mı?**
 Hayır. Açık sayfalarda yalnız izin verdiğiniz ad görünür. Her yayından önce kişisel bilgi taraması yapılır.
@@ -243,12 +247,12 @@ Katılım gönüllü ve ücretsiz. Katılanların adı "Keda wan heye" listesine
 
 **36. Model kimin olacak? Lisansı ne?**
 - **Kod:** Açık, MIT lisansı.
-- **Modelin lisansı:** Henüz kararlaştırılmadı. Karar açıkça duyurulacak.
+- **Model:** Ağırlıklar bugün yayımlanmıyor. Plan, yayımlanan modeli herkesin ücretsiz kullanabilmesi. Bazı hak sahipleri yalnız ticari olmayan kullanıma izin verdiği için lisans yayınla birlikte duyurulacak.
 
 **37. Ücretsiz yapay zekâlar kullanılıyor mu?**
 - **Kullanım sınırı:** Claude'un kullanım hakkı sınırlı, bu yüzden bazı işler başka araçlara bölünüyor.
 - **Rutin güncellemeler:** Basit betiklerle yapılıyor.
-- **Kürtçe metin işleri:** Yalnız açık verilerle Google'ın ücretsiz Gemini'si düşünülüyor.
+- **Kaynak arama ve metin denetimi:** Ücretsiz dış modeller kullanılıyor, yalnız açık veriyle. İzinli kayıtlar onlara gönderilmez.
 - **Yerel modeller:** Kürtçede zayıf olduğu için kullanılmıyor.
 
 ## Güven ve riskler
@@ -266,7 +270,7 @@ Katılım gönüllü ve ücretsiz. Katılanların adı "Keda wan heye" listesine
 **40. Ses kötüye kullanılabilir mi (sahte ses)?**
 Bu gerçek bir risk.
 - **Yayında:** Başkasının sesini kopyalama özelliği kapalı olacak. Sese gizli bir damga eklemek düşünülüyor.
-- **Eğitimde:** Yalnız izinli kayıtlar kullanılır.
+- **Bugün:** İlerleme sayfasında dinlenen sesin, öğrendiği okura benzemediği ölçülüyor.
 
 **41. Proje yarıda kalırsa ne olur?**
 - **Belgeler:** Her karar ve her ölçüm yazılı; biri ayrılsa da iş baştan başlamaz.

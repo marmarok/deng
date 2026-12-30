@@ -1,6 +1,6 @@
 # Pirs û bersiv
 
-*Türkçe: [SSS.md](SSS.md) · English: [FAQ.md](FAQ.md) · Nûkirina dawî: 18ê Cotmeha 2026an*
+*Türkçe: [SSS.md](SSS.md) · English: [FAQ.md](FAQ.md) · Pirsên 11, 15, 17, 21, 23, 24, 32 û 36 di 30ê Kanûna 2026an de hatin nûkirin; yên din bi piranî Cotmeha 2026an vedibêjin*
 
 Ev pirs ji wan pirsên ku birêvebirê projeyê heta niha pirsîne û ji yên ku kesê li projeyê dinêre dikare bipirse hatine berhevkirin. Hemû hejmar ji pelên pîvanan hatine girtin (`pivan/`, `dane/`, `DEFTER.md`). Heke hejmarek xelet an kêm be, ji kerema xwe li GitHubê di beşa "Issues" de binivîsin.
 
@@ -61,14 +61,16 @@ Em modeleke bingehîn a amade digirin û dengê kurdî bi nivîsa wê ya rast n�
 - **Her kar li hesabekî:** Guh, deng û rêzika daneyan li hesabên cuda dimeşin; hesab tevlihev nabin.
 - **Defter:** DEFTER.md dinivîse ka her kar li ku hatiye kirin: karta grafîkê, pêvajoker, Claude bi xwe an Mac.
 
-**11. Çiqas pere hatiye xerckirin?**
-
+**11. Çi vekirî ye, çi girtî ye?**
+- **Vekirî:** pîvan, hejmarên her beşê, amûra puandanê, hevokên ezmûnê, koda perwerdeyên pêşîn ên guh, lîsteya çavkaniyên bi lîsansa vekirî.
+- **Girtî:** giraniyên modelê, deng û nivîsên bi destûr, lîsteya tevahî ya çavkaniyan, rêbazên nû yên perwerdeyê.
+- **Çima:** Tablo di [ENCAM.md](ENCAM.md) de ye (bi tirkî û îngilîzî).
 
 **12. Parçeker çi ye? Divê ji bo kurdî were guhertin?**
 - **Çi dike:** Model nivîsê ne wek tîp an peyv, wek perçeyên biçûk dibîne. Amûra ku nivîsê dike perçe jê re parçeker tê gotin.
 - **Di guh de:** Parçeker hemû tîpên kurdî nas dike; tîpeke nenas tune.
 - **Di deng de:** Peyveke kurdî bi navînî dibe 2,83 perçe; di îngilîzî de ev 1,35 e, di tirkî de 4,18. ê, î, û, ç û ş perçeyên cuda ne.
-- **Biryar:** Niha em wê naguherînin. Heke parçeker were guhertin, divê model hevberên peyvan ji nû ve hîn bibe; bi qasî daneya me ev xeternak e. Ceribandina parçekerê ji bo Kanûnê hatiye plankirin.
+- **Biryar (Mijdar):** Êdî deng kurdî ne perçe bi perçe, tîp bi tîp dibîne; zelalî zêde bû. Parçekera guh neguherî. Hûrgilî: `makale/`.
 
 **13. Di kurdî de ji tîpan zêdetir deng hene?**
 Erê. Di alfabeyê de 31 tîp hene, lê zimanzan zêdetir dengan dihejmêrin:
@@ -91,9 +93,10 @@ Erê. Di alfabeyê de 31 tîp hene, lê zimanzan zêdetir dengan dihejmêrin:
 |---|---|---|---|
 | Common Voice 27 (kurmancî) | CC0 | 44.549 beş, 49,8 saet | ✅ ketiye perwerdeya guh |
 | FLEURS (kurmancî) | CC BY 4.0 | 3.556 beş, 11,7 saet | ✅ ketiye perwerdeya guh |
-| Arşîva Dengê Amerîka | Malê giştî (tenê yên ku VOA bi xwe çêkirine) | ~2.700 tomar, ~1.020 saet | ⬜ li dorê ye (pêşî kontrola zimên) |
+| Arşîva Dengê Amerîka | Malê giştî (tenê yên ku VOA bi xwe çêkirine) | nêzîkî 1.020 saet | ✅ beşek ketiye perwerdeya guh |
+| Tomarên bi destûr | Destûra xwediyê maf | nayê nivîsîn | ✅ di herdu modelan de hene; nayên weşandin |
 
-Lîsteya tevahî: `dane/`.
+Di 29ê Kanûna 2026an de 3.481 saet deng hatibûn amadekirin û ji kontrola kurmancî derbas bûbûn. Piraniya wan hîn di perwerdeyê de nehatine bikaranîn. `dane/` lîsteya perwerdeya pêşîn a guh e (Cotmeh).
 
 **16. Hûn çawa dizanin ku tomarek bi rastî kurdî ye?**
 - **Common Voice û FLEURS:** Jixwe kurdî ne. Di Common Voice de her tomar ji aliyê dilxwazên din ve tê guhdarîkirin û pejirandin.
@@ -106,15 +109,15 @@ Lîsteya tevahî: `dane/`.
 Qaîdeyên tevahî: `dane/qaideyen-ketina-perwerdeye.json`.
 
 **17. Ez çawa dikarim bizanim ku we bi rastî ev tomar bi kar anîne û ji xwe çênekirine?**
-- **Navê her tomarê:** Navê her tomara ku hatiye bikaranîn di `dane/` de nivîsî ye. Navên Common Voice û FLEURSê di pelên wan ên vekirî de dikarin werin dîtin.
-- **Dengê Amerîka:** Girêdana malperê û dirêjiya her tomarê dê di lîsteyê de be. Hûn dikarin lê bitikînin û dirêjiyê berhev bikin.
-- **Hûn bi xwe jî dikarin kontrol bikin:** Kod û encam vekirî ne; hûn dikarin karekî dîsa bimeşînin û heman hejmarê bistînin.
+- **Perwerdeya pêşîn a guh:** Navê her tomara Common Voice û FLEURSê ya ku di Cotmehê de hatiye bikaranîn di `dane/` de nivîsî ye û di pelên wan ên vekirî de tê dîtin.
+- **Tomarên bi destûr:** Em nikarin wan binivîsin an biweşînin, lewma ji derve nayên kontrolkirin. Em vê yekê vekirî dibêjin.
+- **Encam:** Berawirdkirina bi modelên din re li ser komên ezmûnê yên vekirî hatiye kirin. Hejmarên her beşê û amûra puandanê di `pivan/kurmanci-benchmark/` de ne.
 
 **18. Çiqas dane pêwîst e? Ji ku derê tê?**
-- **Ji bo deng:** Rêbera modela bingehîn ji bo zimanekî nû zêdeyî 500 saet dengê paqij pêşniyar dike. Îro 61,5 saet di perwerdeyê de ne.
+- **Ji bo deng:** Rêbera modela bingehîn ji bo zimanekî nû zêdeyî 500 saet dengê paqij pêşniyar dike. Dengê îroyîn ji 33,5 saetên xwendevanekî fêr bûye; bêtir hatiye berhevkirin (binêre pirsa 15an).
 - **Çavkanî:**
-  - Dengê Amerîka (~1.020 saet, li benda kontrolê ye)
-  - radyo, podkast û pirtûkên dengî yên ku me destûr ji wan xwestiye (name hatine şandin, li benda destûra nivîskî ne)
+  - Dengê Amerîka û arşîvên din ên vekirî
+  - radyo, podkast û pirtûkên dengî yên bi destûr
   - xwendin û sohbetên dilxwazan
 
 **19. Tomar li gorî kalîteyê tên dabeşkirin?**
@@ -136,9 +139,11 @@ Erê, çar çîn hene. Her beş bixweber tê pîvandin: deng û qerebalix, deng�
 - **Ji dengê:** Hin xwendevan pirsê wek hevoka asayî dixwînin. Pîvera awazê wan derdixe.
 
 **21. Mafê telîfê û destûr çawa ne?**
-- **Lîsans:** Tenê daneyên bi lîsansa vekirî an malê giştî tên bikaranîn.
-- **Dengê Amerîka:** Tenê tiştên ku VOA bi xwe çêkirine malê giştî ne. Yên AP, Reuters û AFPê ne wisa ne, ji ber vê yekê beşa vîdyoyan li derve ye.
-- **Çavkaniyên bi destûr:** Destûr divê bi destnivîsê, bi dîrok û îmze be. Bi rêyeke duyem tê piştrastkirin.
+- **Daneya vekirî:** Tomarên bi lîsansa vekirî an malê giştî.
+- **Dengê Amerîka:** Tenê tiştên ku VOA bi xwe çêkirine malê giştî ne. Yên AP, Reuters û AFPê ne wisa ne.
+- **Bi destûr:** Em ji xwediyên maf re dinivîsin; erêkirineke zelal bes e. Her destûr bi şertên xwe re tê tomarkirin.
+- **Sînor:** Tomarên bi destûr nayên weşandin û dengê kesî wek kopî nayê pêşkêşkirin.
+- **Îtiraz:** Heke hûn xwediyê tomarekê ne û naxwazin ew were bikaranîn, di beşa Issues de binivîsin; ew nakeve modelên paşê.
 
 **22. Hevokên ezmûnê dikevin perwerdeyê?**
 Na. Komên ezmûnê kilîtkirî ne; kod hevoka ezmûnê ya ku bixwaze bikeve perwerdeyê red dike. Modela ku hevokên ezmûnê berê dîtibin, encameke derew dide.
@@ -149,21 +154,20 @@ Na. Komên ezmûnê kilîtkirî ne; kod hevoka ezmûnê ya ku bixwaze bikeve per
 - **CER:** Di 100 tîpan de çend tîp xelet in.
 - **WER:** Di 100 peyvan de çend peyv xelet in.
 
-Guhê herî baş, 18ê Cotmehê 2026:
+29ê Kanûna 2026an:
 
-| Ezmûn | Modela bingehîn | Guhê me |
-|---|---|---|
-| WER di heman 500 beşan de | %29,3 | **%24,3** |
-| Hemû 999 beş | — | CER %7,1 · WER %24,2 |
-| Common Voice | — | WER %13,4 |
-| FLEURS | — | WER %27,4 |
+| Ezmûn (di 100 peyvan de xeletî) | Modela bingehîn | Guhê me |
+|---|---:|---:|
+| Xwendina dirêj (FLEURS-Kobani) | 30,0 | **25,2** |
+| Xwendina kurt (Common Voice 27) | 16,3 | **13,9** |
+| Çîrokên xwezayî (DoReCo) | 58,1 (modela 3B) | **48,5** |
 
-Armanc di sohbetê de di 100 tîpan de herî zêde 5 xeletî ye. Em hîn di rê de ne.
+Di hevokên kurt ên Common Voice de çar modelên din ên vekirî ji me çêtir in. Ji bo sohbeta rojane em hîn nikarin hejmarekê bidin: ezmûna ku mirov rast dikin neqediyaye.
 
 **24. Rewşa deng çawa ye?**
-- **Awaz:** Di ceribandina dawî de (257 hevok) %70ê pirsan wek pirsê hatin gotin. Di xwendinên mirovan de ev %69 e.
-- **Zelalî:** Hîn têr nake; di 100 tîpan de nêzîkî 16 xeletî.
-- **Çareya sereke:** Bêtir dengê kurdî yê paqij.
+- **Zelalî:** Di 100 tîpan de 2,9 xeletî; di nav heft dengên ku me pîvane de yê herî baş e (29ê Kanûna 2026an).
+- **Awaza pirsan:** Hîn qels e. Di pîvaneke makîneyê de 74 hevokên pirsê her yek 12 caran hatin xwendin; %37ê xwendinan wek pirs hatin bihîstin (29ê Kanûna 2026an).
+- **Xwezayîbûn:** Hîn encameke guhdariya kor a bi têra xwe guhdaran tune ye.
 
 **25. Kî encamên ezmûnê dixwîne? Ew rastiyê nîşan didin?**
 - **Kî encamê derdixe:** Ne mirov, hesabek. Nivîsa guh tîp bi tîp bi nivîsa rast a çavkaniyê re tê berhevkirin.
@@ -219,9 +223,9 @@ Na. Karên hişê çêkirî ji aliyê projeyê ve tên kirin; beşdar guhdarî d
 
 **32. Heke ez dengê xwe bidim, çi dibe? Mafê min çi ye?**
 - **Peyman:** Dengê we bi peymaneke nivîskî tê girtin; ji bo çi were bikaranîn di wê de nivîsî ye.
-- **Tomar li ku dimînin:** Tomar tenê di hesabê veşartî yê birêvebirê projeyê de tên xebitandin; naçin hesabekî din.
+- **Tomar li ku dimînin:** Tomar di depoya girtî ya projeyê de dimînin, tenê ji bo vê projeyê tên bikaranîn û nayên weşandin.
 - **Vegirtina destûrê:** Heke hûn destûra xwe vegerînin, tomara we nakeve modelên paşê.
-- **Kopîkirin:** Gava model were belavkirin, kopîkirina dengê kesên din dê girtî be.
+- **Kopîkirin:** Em dengê we wek kopî pêşkêş nakin.
 
 **33. Agahiyên min ên kesane tên weşandin?**
 Na. Li ser rûpelên vekirî tenê navê ku hûn destûr didin xuya dike. Berî her weşanê kontrola agahiyên kesane tê kirin.
@@ -243,12 +247,12 @@ Beşdarbûn bi dilxwazî û belaş e. Navê beşdaran di lîsteya "Keda wan heye
 
 **36. Model ya kê ye? Lîsansa wê çi ye?**
 - **Kod:** Vekirî ye, bi lîsansa MIT.
-- **Lîsansa modelê:** Hîn nehatiye biryardan. Biryar dê vekirî were ragihandin.
+- **Model:** Giraniyên modelê îro nayên weşandin. Plan ev e ku her kes modela weşandî belaş bi kar bîne. Hin xwediyên maf tenê destûra karanîna ne-bazirganî didin, ji ber vê yekê lîsans dê bi weşanê re were ragihandin.
 
 **37. Zekayên sûnî yên belaş tên bikaranîn?**
 - **Sînorê karanînê:** Mafê karanîna Claude sînorkirî ye, ji ber vê yekê hin kar li amûrên din tên belavkirin.
 - **Nûkirinên rojane:** Bi skrîptên hêsan tên kirin.
-- **Karên nivîsa kurdî:** Gemini ya belaş a Googleê tê fikirîn, tenê bi daneyên vekirî.
+- **Lêgerîna çavkaniyan û kontrola nivîsê:** Modelên belaş ên derve tên bikaranîn, tenê bi daneyên vekirî. Tomarên bi destûr ji wan re nayên şandin.
 - **Modelên herêmî:** Di kurdî de qels in, ji ber vê yekê nayên bikaranîn.
 
 ## Ewlehî û xeter
@@ -266,7 +270,7 @@ Beşdarbûn bi dilxwazî û belaş e. Navê beşdaran di lîsteya "Keda wan heye
 **40. Deng dikare bi awayekî xirab were bikaranîn (dengê sexte)?**
 Ev xetereyeke rastîn e.
 - **Di belavkirinê de:** Kopîkirina dengê kesên din dê girtî be. Danîna mohreke veşartî di nav deng de tê fikirîn.
-- **Di perwerdeyê de:** Tenê tomarên bi destûr tên bikaranîn.
+- **Îro:** Tê pîvandin ku dengê li ser rûpela pêşketinê naşibe xwendevanê ku model jê fêr bûye.
 
 **41. Heke proje di nîvê rê de bimîne, çi dibe?**
 - **Belge:** Her biryar û her pîvan nivîsî ye; heke kesek biçe jî kar ji serî dest pê nake.

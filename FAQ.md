@@ -1,6 +1,6 @@
 # Frequently asked questions
 
-*Kurdî: [PIRS-U-BERSIV.md](PIRS-U-BERSIV.md) · Türkçe: [SSS.md](SSS.md) · Last updated: 18 October 2026*
+*Kurdî: [PIRS-U-BERSIV.md](PIRS-U-BERSIV.md) · Türkçe: [SSS.md](SSS.md) · Questions 11, 15, 17, 21, 23, 24, 32 and 36 were updated on 30 December 2026; the others mostly describe October 2026*
 
 These questions come from what the project lead has asked so far and from what someone looking at the project is likely to ask. Every number comes from the measurement files (`pivan/`, `dane/`, `DEFTER.md`). If a number is wrong or missing, please open an Issue on GitHub.
 
@@ -17,7 +17,7 @@ Large languages have these tools; Kurdish has none, or very weak ones. Today's m
 **3. Who runs it? Who writes the code?**
 - **The project lead:** A native Kurdish speaker who is not a programmer and had never trained an AI model before. Decisions and responsibility are theirs.
 - **Code, measurements and calculations:** Written by Claude, an AI made by Anthropic.
-- **The team:** Two teammates give computing time through their own Kaggle accounts.
+- **The team:** Teammates give computing time through their own Kaggle accounts.
 
 We say this openly. What matters is not who writes the code, but that every result is measured and visible to everyone.
 
@@ -61,14 +61,16 @@ We take an existing base model and show it Kurdish audio with the correct text.
 - **One job per account:** The ear, the voice and the data pipeline each run on their own account, and the accounts are never mixed.
 - **The log:** DEFTER.md records where each job ran: graphics card, processor, Claude itself, or the Mac.
 
-**11. How much money has been spent?**
-Zero so far. Any spending needs the project lead's approval.
+**11. What is open and what is closed?**
+- **Open:** measurements, per-clip counts, the scorer, test sentences, the code of the first ear trainings, the list of freely licensed sources.
+- **Closed:** model weights, audio and transcripts used by permission, the full source list, current training recipes.
+- **Why:** see the table in [ENCAM.md](ENCAM.md#what-is-open-and-what-is-not).
 
 **12. What is a tokenizer? Should it be adapted to Kurdish?**
 - **What it does:** A model does not see text as letters or words but as small pieces. The tool that cuts text into those pieces is the tokenizer.
 - **The ear:** Its tokenizer knows every Kurdish letter; none are unknown.
 - **The voice:** A Kurdish word becomes 2.83 pieces on average, compared with 1.35 for English and 4.18 for Turkish. ê, î, û, ç and ş are separate pieces.
-- **Decision:** No change for now. A new tokenizer would force the model to relearn its word mappings, which is risky with our amount of data. A tokenizer trial is planned for December.
+- **Decision (November):** The voice now sees Kurdish letter by letter instead of in pieces, and clarity improved. The tokenizer of the ear did not change. Details: `makale/`.
 
 **13. Does Kurdish have more sounds than letters?**
 Yes. The alphabet has 31 letters, but linguists count more sounds:
@@ -91,9 +93,10 @@ Sources: Samî Tan; Barzo Omar Mahmoud (2016). The ear writes standard spelling.
 |---|---|---|---|
 | Common Voice 27 (Kurmanji) | CC0 | 44,549 clips, 49.8 h | ✅ in ear training |
 | FLEURS (Kurmanji) | CC BY 4.0 | 3,556 clips, 11.7 h | ✅ in ear training |
-| Voice of America archive | Public domain (only material VOA produced itself) | ~2,700 recordings, ~1,020 h | ⬜ waiting (language check first) |
+| Voice of America archive | Public domain (only material VOA produced itself) | ~1,020 h raw | ✅ part of it in ear training |
+| Recordings used by permission | Permission of the rights holder | not listed | ✅ in both models; never published |
 
-Full list: `dane/`.
+On 29 December 2026, 3,481 hours had been processed and had passed the Kurmanji check. Most of it has not been used in training yet. `dane/` lists the first ear training (October).
 
 **16. How do you know a recording is really Kurdish?**
 - **Common Voice and FLEURS:** Already Kurdish. In Common Voice, other volunteers listen to and approve each recording.
@@ -106,15 +109,15 @@ Full list: `dane/`.
 Full rules: `dane/qaideyen-ketina-perwerdeye.json`.
 
 **17. How can I know you really used these recordings and did not make them up?**
-- **Every recording is named:** Every recording used is named in `dane/`. Common Voice and FLEURS names can be looked up in their own open files.
-- **Voice of America:** The list will include each recording's web address and length, so you can open it and compare the length.
-- **You can check it yourself:** Code and results are open; you can rerun a job and get the same number.
+- **First ear training:** Every Common Voice and FLEURS recording used in October is named in `dane/` and can be looked up in their own open files.
+- **Recordings used by permission:** We cannot list or publish these, so you cannot check them from outside. We say so openly.
+- **Results:** The comparison with other models is on open test sets. Per-clip counts and the scorer are in `pivan/kurmanci-benchmark/`.
 
 **18. How much data is needed, and where will it come from?**
-- **The voice:** The base model's guide recommends more than 500 hours of clean audio for a new language. Today 61.5 hours are in training.
+- **The voice:** The base model's guide recommends more than 500 hours of clean audio for a new language. The current voice learned from 33.5 hours of one reader; more has been collected (see question 15).
 - **Sources:**
-  - Voice of America (~1,020 h, waiting for checks)
-  - radio, podcasts and audiobooks we asked permission for (letters sent, waiting for written permission)
+  - Voice of America and other open archives
+  - radio, podcasts and audiobooks used by permission
   - readings and conversations from volunteers
 
 **19. Are recordings sorted by quality?**
@@ -136,9 +139,11 @@ Yes, into four classes. Each segment is measured automatically: noise, telephone
 - **From the audio:** Some readers read questions flat. The intonation judge filters those out.
 
 **21. What about copyright and permission?**
-- **Licence:** Only openly licensed or public-domain data is used.
-- **Voice of America:** Only material VOA produced itself is public domain. AP, Reuters and AFP material is not, so the video section is left out.
-- **Permitted sources:** The permission must be handwritten, dated and signed, and it is confirmed through a second channel.
+- **Open data:** Openly licensed or public-domain recordings.
+- **Voice of America:** Only material VOA produced itself is public domain. AP, Reuters and AFP material is not.
+- **By permission:** We write to rights holders, and any clear consent is enough. Each permission is recorded together with its conditions.
+- **Limits:** Recordings used by permission are not published, and nobody's voice is offered as a copy.
+- **Objections:** If you own a recording and do not want it used, write under Issues and it will be left out of later models.
 
 **22. Do test sentences go into training?**
 No. Test sets are locked, and the code refuses any test sentence that tries to enter training. A model that has seen the test sentences gives a false score.
@@ -149,21 +154,20 @@ No. Test sets are locked, and the code refuses any test sentence that tries to e
 - **CER:** How many letters in 100 are wrong.
 - **WER:** How many words in 100 are wrong.
 
-Best ear, 18 October 2026:
+29 December 2026:
 
-| Test | Base model | Our ear |
-|---|---|---|
-| WER on the same 500 clips | 29.3% | **24.3%** |
-| All 999 clips | — | CER 7.1% · WER 24.2% |
-| Common Voice | — | WER 13.4% |
-| FLEURS | — | WER 27.4% |
+| Test (words wrong per 100) | Base model | Our ear |
+|---|---:|---:|
+| Long reading (FLEURS-Kobani) | 30.0 | **25.2** |
+| Short reading (Common Voice 27) | 16.3 | **13.9** |
+| Natural storytelling (DoReCo) | 58.1 (3B model) | **48.5** |
 
-The goal is at most 5 errors per 100 letters in conversation. We are not there yet.
+On the short sentences of Common Voice, four other open models do better than ours. We cannot give a number for everyday conversation yet: the test corrected by people is not finished. Details: [ENCAM.md](ENCAM.md#english).
 
 **24. How is the voice doing?**
-- **Intonation:** In the latest trial (257 sentences), 70% of questions sounded like questions. In human readings the figure is 69%.
-- **Intelligibility:** Not good enough yet, about 16 errors per 100 letters.
-- **The real fix:** More clean Kurdish audio.
+- **Clarity:** 2.9 letters wrong per 100, the best of the seven voices we measured (29 December 2026).
+- **Question intonation:** Still weak. In a machine check of 74 question sentences read 12 times each, 37% sounded like questions (29 December 2026).
+- **Naturalness:** We do not have a blind listening result with enough listeners.
 
 **25. Who reads the test results? Do they show the truth?**
 - **Who produces the score:** A calculation, not a person. What the ear wrote is compared letter by letter with the correct text from the source.
@@ -219,9 +223,9 @@ No. The project runs the AI side; participants listen, read, correct and record.
 
 **32. What happens if I give my voice? What are my rights?**
 - **Agreement:** Your voice is taken under a written agreement that says what it will be used for.
-- **Storage:** Recordings are processed only in the project lead's private account and never go to another account.
+- **Storage:** Recordings are kept in the project's closed storage, used only for this project and not published.
 - **Withdrawing:** If you withdraw your permission, your recording stays out of later models.
-- **Copying:** When the model is released, copying other people's voices will be switched off.
+- **Copying:** We will not offer your voice as a copy.
 
 **33. Will my personal information be published?**
 No. Public pages show only the name you allow. Every publication is checked for personal information first.
@@ -243,12 +247,12 @@ Taking part is voluntary and unpaid. Participants are listed by name in "Keda wa
 
 **36. Who owns the model? What licence?**
 - **Code:** Open, under the MIT licence.
-- **Model licence:** Not decided yet. The decision will be announced openly.
+- **Model:** Weights are not published today. The plan is that everyone can use the released model free of charge. The licence will be announced with the release, because some rights holders allow only non-commercial use.
 
 **37. Are free AI tools used?**
 - **Usage limit:** Claude's usage is limited, so some work is moved to other tools.
 - **Routine updates:** Done with simple scripts.
-- **Kurdish text work:** Google's free Gemini is being considered, for open data only.
+- **Searching for sources and checking text:** Free outside models are used, with open data only. Recordings used by permission are never sent to them.
 - **Local models:** Weak in Kurdish, so they are not used.
 
 ## Trust and risks
@@ -266,7 +270,7 @@ Taking part is voluntary and unpaid. Participants are listed by name in "Keda wa
 **40. Could the voice be misused (fake voices)?**
 This is a real risk.
 - **At release:** Copying other people's voices will be switched off. A hidden watermark in the audio is being considered.
-- **In training:** Only recordings with permission are used.
+- **Today:** The voice you can hear on the progress page is checked not to resemble the reader it learned from.
 
 **41. What if the project stops halfway?**
 - **Documents:** Every decision and measurement is written down, so nothing starts from scratch if someone leaves.

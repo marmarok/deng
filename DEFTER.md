@@ -169,6 +169,22 @@ Di kurdî de giranî û awaz her tişt e. Ji ber vê yekê her pêngav bi awazê
 - 🔄 · 👤 · Rûpelên guhdariyê: êdî her guhdar bersivên xwe cuda tomar dike; kesê ku bi hesabekî têneketî be hişyariyê dibîne.
 
 
+## Nû · Kanûn 2026
+
+*Hemû hejmar û yên ku bi ser neketin: [ENCAM.md](ENCAM.md).*
+
+- ✅ 25.11 · 🖥️ · Dengê ku tîp bi tîp dixwîne (S34) û rengekî dengê vekirî: êdî model ne bi dengê xwendevanê destûrdar diaxive. Deh hevokên pêşketinê: `pesketin/`.
+- ❌ 25–28.11 · 🖥️ · Guh bi bêtir xwendina ku mirov nivîsandiye: di ezmûna kevn de baştir bû (−1,38), lê 27.12 li ser xwendevanên nû kêrî tiştekî nehat (+0,15). Bi kar nehat.
+- ❌ 05.12 · 🖥️ · Dengdana sê guhan: ji guhekî bi tenê xirabtir (+0,48).
+- ❌ 16.12 · 🖥️ · Deng bi daneya gelek axêveran: xeletiya tîpan 0,67 zêde bû. Dengê kevn dimîne.
+- ✅ 24.12 · 🖥️ · Heft perwerde di modelekê de hatin yekkirin: di xwendinê de baştir (−0,94). Ji bo sohbetê delîl tune, lewma guhê ku tê bikaranîn neguherî.
+- ✅ 25.12 · 🖥️ · Guh awaza pirsê dibihîze: tenê bi nivîsê %73 rast, bi guh %87. ❌ 26.12: di bernameyên rastîn de heman encam derneket.
+- ✅ 29.12 · 🖥️ · Modeleke zimên ji nav pênc nivîsan yekê hildibijêre: di xwendin û çîrokan de nêzîkî 1 xal baştir; ji bo sohbetê delîl tune.
+- ❌ 29.12 · 🖥️ · Zêdekirina awaza pirsê di dema xwendinê de: pirs çêtir tên bihîstin (%37 → %68), lê carinan xwendin xera dibe. Nehat qebûlkirin.
+- ✅ 29.12 · 🖥️ · Berawirdkirina heşt guh û heft dengan: `pivan/kurmanci-benchmark/`.
+- ✅ 30.12 · 🖥️ · "i" êdî nabe "î": %5,5 → %0,4; xeletiya tîpan 4,9 → 2,0.
+- ⏳ · 👤 · Ezmûna sohbetê: li benda mirovan e ku nivîsan rast bikin. Ev kêmasiya me ya herî mezin e.
+
 ---
 
 *Ev defter piştî her encameke girîng tê nûkirin. Pirs û pêşniyar: li GitHubê, beşa "Issues" (pirs û pêşniyar).*

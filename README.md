@@ -13,9 +13,12 @@ Di kurdî de giranî û awaz her tişt e. Ji ber vê yekê em pêşî awazê dip
 
 ### Heta niha
 
-- **Guh:** Bingeh **Omnilingual LLM-ASR 1B** e (Meta, Apache 2.0). Li ser heman 500 beşan guhê me cara yekem ji modela bingehîn çêtir derket: xeletiya peyvan %29,3 → %26,4. Perwerdeya tam didome.
-- **Dane:** Ji arşîva Dengê Amerîka ~1.020 saet axaftin hatin berhevkirin (malê giştî). Berî perwerdeyê, her beş dê bi modeleke nasîna zimên bê kontrolkirin.
-- **Deng:** VoxCPM2 (Apache 2.0) kurdî hîn dibe. Di ceribandina dawî de, li ser 257 hevokan, pirs bi qasî xwendevanên mirov rast in (%70; mirov %69); zelalî hîn tê baştirkirin.
+*30ê Kanûna 2026an · hemû encam, yên xirab jî: **[ENCAM.md](ENCAM.md)***
+
+- **Guh:** Bingeh **Omnilingual LLM-ASR 1B** e (Meta, Apache 2.0). Xeletiya peyvan di xwendina dirêj de %30,0 → **%25,2**. Di çîrokên xwezayî de %48,5: di nav modelên ku me li wir pîvane de ya herî kêm.
+- **Deng:** Bingeh VoxCPM2 (Apache 2.0) ye. Di 100 tîpan de 2,9 xeletî: di nav heft dengên ku me pîvane de yê herî zelal. Awaza pirsan hîn qels e.
+- **Dane:** 3.481 saet deng ji kontrola kurmancî derbas bûne. Piraniya wan hîn di perwerdeyê de nehatine bikaranîn.
+- **Hîn nayê zanîn:** Guh sohbeta rojane çiqas baş fêm dike û deng çiqas xwezayî ye. Ji bo vê guhdar û edîtor pêwîst in.
 - **Pîvera awazê:** Amûreke ku awaza dawiya hevokê dipîve û dibêje "pirs e an hevoka asayî ye".
 - **Koma hevokên awazê:** 257 hevok, 14 cure. Ev hevok qet nakevin perwerdeyê.
 
@@ -43,13 +46,15 @@ Ji bo pirs û pêşniyaran beşa **Issues** heye. Ji bo vê hesabekî belaş ê 
 | `awaz/` | Pîvera awazê û koma hevokan |
 | `guh/` | Nivîsandina reşnivîsê: LLM 1B nivîsê dide, CTC wextê peyvan |
 | `nivis/` | Amadekirina nivîsê (hejmar, şapka ê/î/û) û qata zimanê kurmancî (deng, lêker, giranî) |
+| [`ENCAM.md`](ENCAM.md) | Encam, tiştên ku bi ser neketin, çi vekirî ye û çi girtî ye · Sonuçlar · Results |
 | `pivan/` | Encamên pîvanan (bi tirkî), di nav de dengên ku alfabe nîşan nade |
 | [`pivan/kurmanci-benchmark/`](pivan/kurmanci-benchmark/) | Berawirdkirina modelên kurmancî · Kurmanji speech models compared · Kurmancî modellerinin karşılaştırması |
-| `dane/` | Lîsteya hemû tomaran: kîjan ketiye perwerdeyê, kîjan li dorê ye |
+| `dane/` | Lîsteya tomarên perwerdeya pêşîn a guh (Cotmeh) û ezmûna guh |
 | `cavkani/` | Nexşeya çavkaniyan: çavkaniyên vekirî, hejmarên giştî û nexşeya devokan |
 | `pesketin/` | Pêşketina dengê modelê: deh hevok, her xwendin bi dîrok |
 | `makale/` | Du gotar (reşnivîs) · İki makale taslağı · Two paper drafts |
 | `DESTEK.md` | Alîkarî · Destek · Help |
+| `were/` | Rûpela pêşwaziyê ji bo dilxwazan · Karşılama · Welcome |
 | `DEFTER.md` | Hemû gav û yên li dorê |
 
 Lîsans: MIT (kod). Daneyên kesên din li vir nînin.
@@ -67,12 +72,14 @@ In Kurdish, stress and intonation carry meaning, so prosody is measured first.
 
 ### So far
 
-- **Speech recognition:** We benchmarked open models on Kurmanji (FLEURS and Common Voice).
-  - The chosen base is Meta's **Omnilingual LLM-ASR 1B** (Apache 2.0). Zero-shot it gets 31.4% WER and 9.1% CER on FLEURS, and 16.4% WER and 4.1% CER on Common Voice 27.
-  - Fine-tuning on free Kaggle T4s is running: the audio encoder is trained and the language model is frozen.
+*30 December 2026 · all results, including the ones that failed: **[ENCAM.md](ENCAM.md#english)***
+
+- **Speech recognition:** Built on Meta's **Omnilingual LLM-ASR 1B** (Apache 2.0). Word errors on long reading (FLEURS-Kobani) went from 30.0% to **25.2%**. On natural storytelling (DoReCo) it makes 48.5%, the lowest of the models we measured there. On short Common Voice sentences four other open models are better.
+- **Voice:** Built on VoxCPM2 (Apache 2.0). 2.9 letters in 100 are heard wrong, the clearest of the seven voices we measured. Question intonation is still weak.
+- **Data:** 3,481 hours have passed the Kurmanji check. Most of it has not been used in training yet.
+- **Not known yet:** how good the ear is on everyday conversation, and how natural the voice sounds to listeners.
 - **Intonation judge:** A small logistic model on the final pitch contour that tells yes/no questions from statements.
   - On human Common Voice reads, it rates 89% of statements and 69% of questions as such.
-  - Current TTS models get question intonation right less than half the time.
 - **Prosody test set:** 257 sentences in 14 types, mostly from Common Voice (CC0). These sentences are locked and never used for training.
 
 🔊 **Listen:** each time the voice improves it reads the same ten locked sentences: **[marmarok.github.io/deng/pesketin](https://marmarok.github.io/deng/pesketin/)**
